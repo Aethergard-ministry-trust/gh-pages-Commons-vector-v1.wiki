@@ -1,0 +1,212 @@
+Welcome to the gh-pages-Commons-vector-v1 wiki!
+Commons Vector Protocol
+
+[[https://aethergard-ministry-trust.github.io/gh-pages-Commons-vector-v1/][commons-vector-v1 · open archive
+
+Det Levende Arkivet]]
+
+[[https://automagicknight.github.io/Commons-vector-v1/][Commons Vector Protocol · IPFS provenance[[url]]]]
+
+Det Levende Arkivet (The Living Archive) is an open provenance and archival system built around the Commons Vector Protocol (CVP), a browser-based framework for creating, signing, linking, and verifying cryptographic records using IPFS-compatible content addressing and Ed25519 digital signatures. The project combines documentation, archival tooling, and a local-first verification environment into a single platform.
+
+Unlike conventional archives that rely on centralized databases and administrators, Det Levende Arkivet focuses on independently verifiable records whose integrity can be confirmed through cryptographic operations performed directly in the user's browser.
+
+Overview
+
+The Commons Vector Protocol is designed as a provenance system rather than a blockchain, registry, or legal authority. It allows users to create signed records known as instruments, associate them with contextual vectors, and organize them into verifiable historical chains.
+
+The platform presents itself as:
+
+"A browser-side provenance prototype" that signs instruments with an Ed25519 key, derives content addresses using SHA-512, and verifies linked records locally.
+
+The archive operates through a local-first model where signing, verification, hashing, and record generation occur within the browser rather than on remote servers.
+
+Core Concepts
+Instrument
+
+An Instrument is a signed record that may represent:
+
+A document
+A declaration
+An artwork
+A registration
+A digital artifact
+
+Each instrument contains content references, contextual metadata, vector coordinates, signatures, and provenance information.
+
+CID
+
+A Content Identifier (CID) is a content-addressed reference derived from data. The protocol uses CIDv1 with SHA-512 hashing unless an existing CID is supplied.
+
+The CID identifies content but does not itself provide historical or governance context.
+
+Provenance
+
+Provenance refers to the historical sequence linking records together through cryptographic references to previous instruments.
+
+The chain serves as the archive's memory layer.
+
+Tri-Vector Architecture
+
+The Commons Vector Protocol organizes contextual information using three coordinates known as the Tri-Vector.
+
+Identity Vector (tri_vector)
+
+Represents:
+
+"Who or what" the record concerns.
+
+Spatial Vector (spatial_vector)
+
+Represents:
+
+"Where it sits" within the namespace or archive structure.
+
+Rule Vector (rule_vector)
+
+Represents:
+
+"How it is read" through applicable rules, dictionaries, or interpretation frameworks.
+
+Together these vectors provide context beyond content alone and form part of the protocol's identity model.
+
+Genesis Dictionary
+
+The archive references a shared namespace dictionary called:
+
+TRUST-ORDBOK-v2.0-IPFS
+
+The dictionary defines common terms and meanings used throughout the archive and serves as the semantic foundation of the namespace.
+
+The project summarizes this relationship as:
+
+Plain Text
+The dictionary defines meaning.
+The record preserves meaning.
+The chain proves history.
+The archive preserves memory.
+
+Record Creation Process
+
+The platform describes the lifecycle of a record as:
+
+Plain Text
+Observe
+→ Record
+→ Sign
+→ CID
+→ Archive
+
+When a file is selected:
+
+The file remains on the user's device.
+The browser computes a SHA-512 digest.
+A CID is derived locally.
+A signed instrument is created.
+The record is stored locally in the browser archive.
+Optional IPFS upload can be performed to a user-configured local node.
+
+The platform states that the original file is not automatically uploaded or published upon selection.
+
+Local-First Architecture
+
+Det Levende Arkivet follows a local-first security model.
+
+Private Keys
+
+The Ed25519 signing key:
+
+Remains inside the browser
+Is stored as a non-extractable key
+Is not included in exports
+Is not transmitted to servers
+Records
+
+Signed records are stored in local browser storage and may be exported as JSON archives.
+
+Verification
+
+Verification occurs locally through the browser using:
+
+Signature validation
+Content hashing
+CID verification
+Chain-link verification
+IPFS Integration
+
+The protocol integrates with IPFS while maintaining user control over publication.
+
+Features include:
+
+SHA-512 content hashing
+CIDv1 generation
+Optional Kubo node pinning
+Local archive export
+Content reference cataloging
+
+The project notes that uploads occur only after explicit user action and that Pinata upload functionality is not implemented in the browser prototype.
+
+Verification Model
+
+CVP uses cryptographic verification rather than institutional trust.
+
+A valid record allows verification of:
+
+Content hashes
+Digital signatures
+Public keys
+Chain continuity
+Record integrity
+
+The platform explicitly states that verification does not independently prove:
+
+Real-world identity
+Legal ownership
+Patent rights
+Trusted timestamps
+Factual truth
+Legal status
+Philosophy
+
+Det Levende Arkivet describes itself as:
+
+"An open provenance system."
+
+The project emphasizes a distinction between content, meaning, history, and memory:
+
+Plain Text
+All is Mind.
+Mind becomes Definition.
+Definition becomes Record.
+Record becomes CID.
+CID becomes Instrument.
+Instrument becomes Provenance.
+Provenance becomes Memory.
+Memory becomes Archive.
+
+This progression forms the conceptual framework behind the archive and its approach to digital preservation.
+
+Limitations
+
+The current implementation is presented as a prototype. According to the project documentation, it does not provide:
+
+A global registry
+Trusted timestamps
+Legal registration
+Identity verification
+Guaranteed permanence
+Global consensus
+Automatic IPFS persistence
+
+Instead, it focuses on cryptographic integrity, local verification, and portable provenance records.
+
+See Also
+Commons Vector Protocol Presentation
+Commons Vector Protocol Audit Guide
+TRUST-ORDBOK-v2.0-IPFS
+CVP AI-Agent Instrument
+Linux-AI Distribution Instrument
+
+Motto:
+
+The dictionary defines meaning. The record preserves meaning. The chain proves history. The archive preserves memory.[[url]]
